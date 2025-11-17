@@ -1,0 +1,91 @@
+﻿@{
+    ViewBag.Title = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- Hero Section -->
+<section class="hero bg-primary text-white text-center py-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Learn From the Best Courses Online</h1>
+        <p class="lead mt-3">Upskill yourself with high-quality courses in tech, design, and business.</p>
+        <a href="@Url.Action(" Registration", "User" )" class="btn btn-light btn-lg mx-2">Register</a>
+        <a href="@Url.Action(" Login", "User" )" class="btn btn-outline-light btn-lg mx-2">Student Login</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Why Choose Us?</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <i class="bi bi-laptop display-4 mb-3 text-primary"></i>
+                <h4>Online Learning</h4>
+                <p>Access courses anytime, anywhere with flexible online learning.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <i class="bi bi-award display-4 mb-3 text-primary"></i>
+                <h4>Certified Courses</h4>
+                <p>Earn certificates from industry experts to boost your career.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <i class="bi bi-people display-4 mb-3 text-primary"></i>
+                <h4>Expert Mentors</h4>
+                <p>Learn from experienced instructors who guide you step by step.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Popular Courses Section -->
+<section class="popular-courses py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Popular Courses</h2>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="~/images/course1.jpg" class="card-img-top" alt="Web Development">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Web Development Bootcamp</h5>
+                        <p class="card-text flex-grow-1">Learn HTML, CSS, JavaScript, and modern frameworks like React.</p>
+                        <a href="#" class="btn btn-primary mt-auto w-100">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="~/images/course2.jpg" class="card-img-top" alt="Data Science">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Data Science & AI</h5>
+                        <p class="card-text flex-grow-1">Master Python, Machine Learning, and AI concepts for real-world projects.</p>
+                        <a href="#" class="btn btn-primary mt-auto w-100">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Course">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Digital Marketing</h5>
+                        <p class="card-text flex-grow-1">Learn SEO, social media, email marketing, and analytics to grow businesses online.</p>
+                        <a href="#" class="btn btn-primary mt-auto w-100">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta py-5 text-center text-white bg-dark">
+    <div class="container">
+        <h2>Start Learning Today!</h2>
+        <p class="mb-4">Join thousands of students worldwide and grow your skills.</p>
+        <a href="@Url.Action(" Registration", "User" )" class="btn btn-light btn-lg">Register Now</a>
+    </div>
+</section>

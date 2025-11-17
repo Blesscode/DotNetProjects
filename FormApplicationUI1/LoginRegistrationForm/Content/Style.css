@@ -1,0 +1,146 @@
+﻿:root {
+    --bg-1: #0f1724;
+    --accent-1: #ff6b6b;
+    --accent-2: #7c5cff;
+    --muted: rgba(255,255,255,0.7);
+    --card-radius: 18px;
+    --shadow: 0 10px 30px rgba(2,6,23,0.6);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-1);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--accent-2);
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 600;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: rgba(255,255,255,0.05);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+}
+
+    .hero h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        color: var(--muted);
+    }
+
+.btn {
+    background: linear-gradient(90deg, var(--accent-2), var(--accent-1));
+    border: none;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 10px;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    margin-top: 40px;
+    font-size: 14px;
+}
+/* Forms (Login / Register) */
+.form-hero {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+    .form-hero h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .form-hero p {
+        color: var(--muted);
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+/* Input Fields */
+.form-input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 15px;
+}
+
+    .form-input::placeholder {
+        color: var(--muted);
+    }
+
+/* Buttons */
+.form-btn {
+    background: linear-gradient(90deg, var(--accent-2), var(--accent-1));
+    border: none;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 12px;
+    width: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .form-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(2, 6, 23, 0.5);
+    }
+
+/* Links inside forms */
+.form-hero a {
+    color: var(--accent-2);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+    .form-hero a:hover {
+        color: var(--accent-1);
+    }

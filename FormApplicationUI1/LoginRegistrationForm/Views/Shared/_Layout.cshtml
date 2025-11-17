@@ -1,0 +1,33 @@
+﻿@* My comments *@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - CinemaGlow Home Page</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">CinemaGlow</div>
+            <nav>
+                @Html.ActionLink("Home", "Index", "Home", null, new { @class = "nav-link" })
+                <a href="#" id="moviesLink">Movies</a>
+                @Html.ActionLink("Login", "Login", "Home", null, new { @class = "nav-link" })
+                @Html.ActionLink("Register", "Register", "Home", null, new { @class = "nav-link" })
+            </nav>
+        </header>
+
+        @RenderBody()
+        <footer>
+            © <span id="year"></span> CinemaGlow — All rights reserved.
+        </footer>
+    </div>
+
+        @Scripts.Render("~/bundles/jquery")
+        @Scripts.Render("~/bundles/bootstrap")
+        @RenderSection("scripts", required: false)
+</body>
+</html>

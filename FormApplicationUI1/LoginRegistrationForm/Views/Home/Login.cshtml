@@ -1,0 +1,23 @@
+﻿@model LoginRegistrationForm.Models.User
+@{
+    ViewBag.Title = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml"; // use your layout
+}
+
+<section class="hero" style="max-width:400px;margin:50px auto;padding:30px;">
+    <h1>Login</h1>
+    <p>Access full features and movie listings by logging in.</p>
+
+    <form method="post" action="@Url.Action("Login", "Home")">
+        <input type="email" name="Email" placeholder="Email" required class="form-input" />
+        <span class="text-danger">@Html.ValidationMessageFor(m => m.Email)</span>
+        <input type="password" name="Password" placeholder="Password" required class="form-input" />
+        <span class="text-danger">@Html.ValidationMessageFor(m => m.Password)</span>
+        <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p style="margin-top:12px;color:var(--muted);font-size:14px;">
+        Don't have an account? <a href="@Url.Action("Register","Account")" style="color:var(--accent-2)">Register</a>
+    </p>
+</section>
+

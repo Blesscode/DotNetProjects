@@ -1,0 +1,28 @@
+﻿@model WebApplication1.Models.User
+@{
+    ViewBag.Title = "Registration";
+}
+<main aria-labelledby="title">
+   
+
+    <p>Please enter your details below:</p>
+    @using (Html.BeginForm())
+    {
+        <div>
+            @Html.LabelFor(m => m.Name)
+            @Html.TextBoxFor(m => m.Name, new { @class = "form-control" })
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Phone)
+            @Html.TextBoxFor(m => m.Phone, new { @class = "form-control" })
+        </div>
+
+        <button type="submit" class="btn btn-primary">Register</button>
+    }
+</main>

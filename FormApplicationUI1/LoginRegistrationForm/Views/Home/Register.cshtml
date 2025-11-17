@@ -1,0 +1,26 @@
+﻿@model LoginRegistrationForm.Models.User
+@{
+    ViewBag.Title = "Register";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="hero" style="max-width:400px;margin:50px auto;padding:30px;">
+    <h1>Create Account</h1>
+    <p>Join CinemaGlow and unlock booking, vouchers, and personalized picks.</p>
+
+    <form method="post" action="@Url.Action("Register", "Home")">
+        <input type="text" name="Name" placeholder="Full Name" required class="form-input" />
+        <span class="text-danger">@Html.ValidationMessageFor(m => m.Name)</span>
+        <input type="email" name="Email" placeholder="Email" required class="form-input" />
+        <span class="text-danger">@Html.ValidationMessageFor(m => m.Email)</span>
+        <input type="password" name="Password" placeholder="Password" required class="form-input" />
+        <span class="text-danger">@Html.ValidationMessageFor(m => m.Password)</span>
+        <button type="submit" class="btn">Register</button>
+    </form>
+
+    <p style="margin-top:12px;color:var(--muted);font-size:14px;">
+        Already have an account? <a href="@Url.Action("Login","Account")" style="color:var(--accent-2)">Login</a>
+    </p>
+</section>
+
+
