@@ -1,0 +1,6 @@
+@_02_Get_With_EntityFramework_HostAddress = http://localhost:5193
+
+GET {{_02_Get_With_EntityFramework_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

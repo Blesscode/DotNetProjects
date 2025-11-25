@@ -1,0 +1,132 @@
+﻿@using StudentManagement2.Models.ViewModels
+@model StudentRegisterViewModel
+
+  @*   <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" /> *@
+
+    <style>
+        body {
+            background: radial-gradient(circle at top, #6a0dad, #000000);
+            font-family: "Segoe UI", sans-serif;
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .card-custom {
+            background: #1a1a1a;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 0px 20px rgba(138, 43, 226, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .form-control {
+            background-color: #262626;
+            border: 1px solid #6a0dad;
+            color: #e6e6e6;
+        }
+
+        .form-control:focus {
+            background-color: #262626;
+            border-color: #9d4cff;
+            box-shadow: 0 0 10px rgba(157, 76, 255, 0.6);
+            color: white;
+        }
+
+        .btn-purple {
+            background: #9d4cff;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .btn-purple:hover {
+            background: #b57aff;
+            box-shadow: 0px 0px 12px rgba(181, 122, 255, 0.7);
+            transform: translateY(-3px);
+        }
+
+        .header-text {
+            font-size: 34px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #e0c3ff;
+        }
+
+        .small-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .small-link a {
+            color: #cfaaff;
+            text-decoration: none;
+        }
+
+        .small-link a:hover {
+            color: #e8d4ff;
+        }
+    </style>
+
+<body>
+    <div class="container d-flex justify-content-center align-items-center" style="min-height:90vh;">
+        <div class="col-md-5">
+            <div class="card-custom">
+
+                <div class="header-text">Create an Account</div>
+                <form asp-action="Register" asp-controller="Home" method="post">
+                    <!--Name-->
+                    <div class="mb-3">
+                        <label asp-for="StudentName" class="form-label">Full Name</label>
+                        <input asp-for="StudentName" class="form-control" />
+                        <span asp-validation-for="StudentName" class="text-danger"></span>
+                    </div>
+                    <!--Email-->
+                    <div class="mb-3">
+                        <label asp-for="StudentEmail" class="form-label">Full Email</label>
+                        <input type="email" asp-for="StudentEmail" placeholder="abc@gmail.com" class="form-control" />
+                        <span asp-validation-for="StudentEmail" class="text-danger"></span>
+                    </div>
+                    <!--Phone-->
+                    <div class="mb-3">
+                        <label asp-for="StudentPhone" class="form-label">Phone</label>
+                        <input type="number" asp-for="StudentPhone" placeholder="123456789" class="form-control" />
+                        <span asp-validation-for="StudentPhone" class="text-danger"></span>
+                    </div>
+                    <!--Dropdown List of avaliable subjects you can choose-->
+                    <label asp-for="SubjectIds" class="form-label">Subject</label>
+                    <select asp-for="SubjectIds" asp-items="Model.Subjects" class="form-control form-select" style="background-color:#262626; color:white; border:1px solid #6a0dad;" multiple>
+                        <option value="">--Select--</option>
+                    </select>
+                    <span asp-validation-for="SubjectIds" class="text-danger"></span>
+                    <!--Password-->
+                    <div class="mb-3">
+                        <label asp-for="SPwd" class="form-label">Phone</label>
+                        <input type="password" asp-for="SPwd" placeholder="5digits" class="form-control" />
+                        <span asp-validation-for="SPwd" class="text-danger"></span>
+                    </div>
+                    <button type="submit" class="btn btn-purple">Register</button>
+
+                    <p class="small-link">
+                        Already have an account?
+                        <a asp-controller="Home" asp-action="Login">Login</a>
+                    </p>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>

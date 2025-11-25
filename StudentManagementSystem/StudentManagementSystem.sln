@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagement", "StudentManagement\StudentManagement.csproj", "{29CF80BF-71D5-48B5-839B-AAF6B20F0BE2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagement2", "StudentManagement2\StudentManagement2.csproj", "{82868DF7-3E6D-14F7-C773-7B4A5DE520CB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{29CF80BF-71D5-48B5-839B-AAF6B20F0BE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{29CF80BF-71D5-48B5-839B-AAF6B20F0BE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{29CF80BF-71D5-48B5-839B-AAF6B20F0BE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82868DF7-3E6D-14F7-C773-7B4A5DE520CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82868DF7-3E6D-14F7-C773-7B4A5DE520CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82868DF7-3E6D-14F7-C773-7B4A5DE520CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82868DF7-3E6D-14F7-C773-7B4A5DE520CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
